@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('disciplines', function (Blueprint $table) {
-            $table->id()->primary()->comment('Identificador único da disciplina');
+            $table->id()->comment('Identificador único da disciplina');
             $table->string('name')->comment('Nome da disciplina');
             $table->string('code')->unique()->comment('Código da disciplina');
             $table->integer('ch')->comment('Carga horária da disciplina');
